@@ -1,0 +1,70 @@
+{
+  "site": "cocomama",
+  "originalUrl": "https://cocomama.id/",
+  "originalDomain": "cocomama.id",
+  "siteType": "multi-page",
+  "industry": "spa-skincare-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Almendra (closest Google match to the image logo)",
+    "allowed": [
+      "Almendra"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#4a2309",
+      "#a8683a"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "non-sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": [
+      ".cstory"
+    ]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#46 Tactile / Textural",
+    "supporting": [
+      "#100 Coastal Minimalism"
+    ],
+    "layout": [
+      "#61 Magazine Grid"
+    ],
+    "interaction": [
+      "#72 Scroll-Triggered Animation",
+      "#71 Micro-interaction-Driven UI",
+      "3D scroll story (procedural Three.js coconut, inspired by palmo.co.in)"
+    ]
+  },
+  "notes": [
+    "User: spacing between sections and blocks no more than 5px; no play/pause buttons; no numbers on slideshows.",
+    "Images served unoptimized (images.unoptimized) from pre-built WebP sm/lg variants.",
+    "User (11 Dec 2026): asked for the palmo.co.in 3D animation effect and a more interactive site. The home page has one sticky-stage 3D coconut story (.cstory, exempt from the one-screen height rule); the canvas stays inside that section. Everything else keeps the no-pin rule."
+  ]
+}

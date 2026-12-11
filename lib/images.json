@@ -1,0 +1,491 @@
+{
+ "hero-banner": {
+  "w": 1983,
+  "h": 793,
+  "lg": "/img/hero-banner-lg.webp",
+  "set": [
+   [
+    "/img/hero-banner-xs.webp",
+    480
+   ],
+   [
+    "/img/hero-banner-sm.webp",
+    1000
+   ],
+   [
+    "/img/hero-banner-lg.webp",
+    1983
+   ]
+  ]
+ },
+ "paper": {
+  "w": 1536,
+  "h": 1024,
+  "lg": "/img/paper-lg.webp",
+  "set": [
+   [
+    "/img/paper-xs.webp",
+    480
+   ],
+   [
+    "/img/paper-sm.webp",
+    768
+   ],
+   [
+    "/img/paper-lg.webp",
+    1536
+   ]
+  ]
+ },
+ "map": {
+  "w": 1530,
+  "h": 1028,
+  "lg": "/img/map-lg.webp",
+  "set": [
+   [
+    "/img/map-xs.webp",
+    480
+   ],
+   [
+    "/img/map-sm.webp",
+    800
+   ],
+   [
+    "/img/map-lg.webp",
+    1530
+   ]
+  ]
+ },
+ "transfer": {
+  "w": 1024,
+  "h": 1024,
+  "lg": "/img/transfer-lg.webp",
+  "set": [
+   [
+    "/img/transfer-xs.webp",
+    480
+   ],
+   [
+    "/img/transfer-sm.webp",
+    640
+   ],
+   [
+    "/img/transfer-lg.webp",
+    1024
+   ]
+  ]
+ },
+ "pink-beach": {
+  "w": 1920,
+  "h": 2562,
+  "lg": "/img/pink-beach-lg.webp",
+  "set": [
+   [
+    "/img/pink-beach-xs.webp",
+    480
+   ],
+   [
+    "/img/pink-beach-sm.webp",
+    960
+   ],
+   [
+    "/img/pink-beach-lg.webp",
+    1920
+   ]
+  ]
+ },
+ "team-palms": {
+  "w": 1080,
+  "h": 1350,
+  "lg": "/img/team-palms-lg.webp",
+  "set": [
+   [
+    "/img/team-palms-xs.webp",
+    480
+   ],
+   [
+    "/img/team-palms-sm.webp",
+    640
+   ],
+   [
+    "/img/team-palms-lg.webp",
+    1080
+   ]
+  ]
+ },
+ "team-office": {
+  "w": 960,
+  "h": 1280,
+  "lg": "/img/team-office-lg.webp",
+  "set": [
+   [
+    "/img/team-office-xs.webp",
+    480
+   ],
+   [
+    "/img/team-office-sm.webp",
+    640
+   ],
+   [
+    "/img/team-office-lg.webp",
+    960
+   ]
+  ]
+ },
+ "therapist": {
+  "w": 960,
+  "h": 1280,
+  "lg": "/img/therapist-lg.webp",
+  "set": [
+   [
+    "/img/therapist-xs.webp",
+    480
+   ],
+   [
+    "/img/therapist-sm.webp",
+    640
+   ],
+   [
+    "/img/therapist-lg.webp",
+    960
+   ]
+  ]
+ },
+ "menu-en": {
+  "w": 1054,
+  "h": 1492,
+  "lg": "/img/menu-en-lg.webp",
+  "set": [
+   [
+    "/img/menu-en-xs.webp",
+    480
+   ],
+   [
+    "/img/menu-en-sm.webp",
+    640
+   ],
+   [
+    "/img/menu-en-lg.webp",
+    1054
+   ]
+  ]
+ },
+ "menu-cn": {
+  "w": 1024,
+  "h": 1536,
+  "lg": "/img/menu-cn-lg.webp",
+  "set": [
+   [
+    "/img/menu-cn-xs.webp",
+    480
+   ],
+   [
+    "/img/menu-cn-sm.webp",
+    640
+   ],
+   [
+    "/img/menu-cn-lg.webp",
+    1024
+   ]
+  ]
+ },
+ "spa-team": {
+  "w": 1800,
+  "h": 1200,
+  "lg": "/img/spa-team-lg.webp",
+  "set": [
+   [
+    "/img/spa-team-xs.webp",
+    480
+   ],
+   [
+    "/img/spa-team-sm.webp",
+    960
+   ],
+   [
+    "/img/spa-team-lg.webp",
+    1800
+   ]
+  ]
+ },
+ "massage-legs": {
+  "w": 500,
+  "h": 500,
+  "lg": "/img/massage-legs-lg.webp",
+  "set": [
+   [
+    "/img/massage-legs-lg.webp",
+    500
+   ]
+  ]
+ },
+ "massage-feet": {
+  "w": 500,
+  "h": 500,
+  "lg": "/img/massage-feet-lg.webp",
+  "set": [
+   [
+    "/img/massage-feet-lg.webp",
+    500
+   ]
+  ]
+ },
+ "lip-balm": {
+  "w": 1100,
+  "h": 1650,
+  "lg": "/img/lip-balm-lg.webp",
+  "set": [
+   [
+    "/img/lip-balm-xs.webp",
+    480
+   ],
+   [
+    "/img/lip-balm-sm.webp",
+    600
+   ],
+   [
+    "/img/lip-balm-lg.webp",
+    1100
+   ]
+  ]
+ },
+ "sunscreen-face": {
+  "w": 1067,
+  "h": 1334,
+  "lg": "/img/sunscreen-face-lg.webp",
+  "set": [
+   [
+    "/img/sunscreen-face-xs.webp",
+    480
+   ],
+   [
+    "/img/sunscreen-face-sm.webp",
+    640
+   ],
+   [
+    "/img/sunscreen-face-lg.webp",
+    1067
+   ]
+  ]
+ },
+ "sunscreen-smile": {
+  "w": 864,
+  "h": 864,
+  "lg": "/img/sunscreen-smile-lg.webp",
+  "set": [
+   [
+    "/img/sunscreen-smile-xs.webp",
+    480
+   ],
+   [
+    "/img/sunscreen-smile-sm.webp",
+    640
+   ],
+   [
+    "/img/sunscreen-smile-lg.webp",
+    864
+   ]
+  ]
+ },
+ "parfum-balm": {
+  "w": 1100,
+  "h": 1467,
+  "lg": "/img/parfum-balm-lg.webp",
+  "set": [
+   [
+    "/img/parfum-balm-xs.webp",
+    480
+   ],
+   [
+    "/img/parfum-balm-sm.webp",
+    600
+   ],
+   [
+    "/img/parfum-balm-lg.webp",
+    1100
+   ]
+  ]
+ },
+ "sunscreen-hands": {
+  "w": 1200,
+  "h": 1800,
+  "lg": "/img/sunscreen-hands-lg.webp",
+  "set": [
+   [
+    "/img/sunscreen-hands-xs.webp",
+    480
+   ],
+   [
+    "/img/sunscreen-hands-sm.webp",
+    640
+   ],
+   [
+    "/img/sunscreen-hands-lg.webp",
+    1200
+   ]
+  ]
+ },
+ "moisturizer": {
+  "w": 1600,
+  "h": 1200,
+  "lg": "/img/moisturizer-lg.webp",
+  "set": [
+   [
+    "/img/moisturizer-xs.webp",
+    480
+   ],
+   [
+    "/img/moisturizer-sm.webp",
+    800
+   ],
+   [
+    "/img/moisturizer-lg.webp",
+    1600
+   ]
+  ]
+ },
+ "yoga-beach": {
+  "w": 1200,
+  "h": 1800,
+  "lg": "/img/yoga-beach-lg.webp",
+  "set": [
+   [
+    "/img/yoga-beach-xs.webp",
+    480
+   ],
+   [
+    "/img/yoga-beach-sm.webp",
+    640
+   ],
+   [
+    "/img/yoga-beach-lg.webp",
+    1200
+   ]
+  ]
+ },
+ "coconut-oil": {
+  "w": 1200,
+  "h": 1800,
+  "lg": "/img/coconut-oil-lg.webp",
+  "set": [
+   [
+    "/img/coconut-oil-xs.webp",
+    480
+   ],
+   [
+    "/img/coconut-oil-sm.webp",
+    640
+   ],
+   [
+    "/img/coconut-oil-lg.webp",
+    1200
+   ]
+  ]
+ },
+ "sunscreen-beach": {
+  "w": 1200,
+  "h": 1800,
+  "lg": "/img/sunscreen-beach-lg.webp",
+  "set": [
+   [
+    "/img/sunscreen-beach-xs.webp",
+    480
+   ],
+   [
+    "/img/sunscreen-beach-sm.webp",
+    640
+   ],
+   [
+    "/img/sunscreen-beach-lg.webp",
+    1200
+   ]
+  ]
+ },
+ "parfum": {
+  "w": 1066,
+  "h": 1600,
+  "lg": "/img/parfum-lg.webp",
+  "set": [
+   [
+    "/img/parfum-xs.webp",
+    480
+   ],
+   [
+    "/img/parfum-sm.webp",
+    600
+   ],
+   [
+    "/img/parfum-lg.webp",
+    1066
+   ]
+  ]
+ },
+ "yoga-morning": {
+  "w": 1024,
+  "h": 1536,
+  "lg": "/img/yoga-morning-lg.webp",
+  "set": [
+   [
+    "/img/yoga-morning-xs.webp",
+    480
+   ],
+   [
+    "/img/yoga-morning-sm.webp",
+    640
+   ],
+   [
+    "/img/yoga-morning-lg.webp",
+    1024
+   ]
+  ]
+ },
+ "yin-yoga": {
+  "w": 1024,
+  "h": 1535,
+  "lg": "/img/yin-yoga-lg.webp",
+  "set": [
+   [
+    "/img/yin-yoga-xs.webp",
+    480
+   ],
+   [
+    "/img/yin-yoga-sm.webp",
+    640
+   ],
+   [
+    "/img/yin-yoga-lg.webp",
+    1024
+   ]
+  ]
+ },
+ "diver": {
+  "w": 1066,
+  "h": 1600,
+  "lg": "/img/diver-lg.webp",
+  "set": [
+   [
+    "/img/diver-xs.webp",
+    480
+   ],
+   [
+    "/img/diver-sm.webp",
+    640
+   ],
+   [
+    "/img/diver-lg.webp",
+    1066
+   ]
+  ]
+ },
+ "logo": {
+  "w": 576,
+  "h": 141,
+  "lg": "/img/logo.webp",
+  "set": [
+   [
+    "/img/logo.webp",
+    576
+   ]
+  ]
+ }
+}

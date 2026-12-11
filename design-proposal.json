@@ -1,0 +1,13 @@
+{
+  "site": "cocomama",
+  "industry": "spa-beauty",
+  "style": { "primary": "#46 Tactile / Textural", "supporting": ["#100 Coastal Minimalism"], "layout": ["#61 Magazine Grid"], "interaction": ["#72 Scroll-Triggered Animation", "#71 Micro-interaction-Driven UI"] },
+  "fonts": ["Almendra"],
+  "palette": ["#4a2309", "#a8683a"],
+  "hero": "full-bleed illustrated banner with slow zoom, kinetic heading on the deck, coconut-circle photo pair",
+  "sections": ["banner hero", "magazine story with coconut-circle crops", "four-tile service strip with 4px seams", "map + spa switcher", "dark coconut transfer split", "pink beach closing band", "paper ticket price list", "poster pair", "product shelf grid"],
+  "motifs": ["twin coconut circles from the logo", "paper texture from the original site background"],
+  "components": ["CoconutPair", "SpaSwitcher", "PriceTicket", "ProductShelf", "MenuLanguageToggle"],
+  "header": "non-sticky, logo left, menu right",
+  "footer": "compact paper footer, three columns"
+}
