@@ -10,3 +10,6 @@ qa-*/
 next-env.d.ts
 *.tsbuildinfo
 audit/
+
+.vercel
+.env*
